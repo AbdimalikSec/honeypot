@@ -1,0 +1,9 @@
+Client 127.0.0.1 attempted connection with username: username, password: password
+127.0.0.1, username, password
+command b'pwd'executed by  127.0.0.1
+command b'whoami'executed by  127.0.0.1
+command b'ls'executed by  127.0.0.1
+command b'cat jumbox1.conf'executed by  127.0.0.1
+Client 127.0.0.1 attempted connection with username: username, password: 
+127.0.0.1, username, 
+command b'whoami'executed by  127.0.0.1
