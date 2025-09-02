@@ -51,3 +51,5 @@ def run_app(port=5000, input_username="admin", input_password="deboo"):
 
      return app
 
+if __name__ == "__main__":
+    run_app(port=5000, input_username="admin", input_password="deboo")

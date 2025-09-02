@@ -149,7 +149,7 @@ def client_handle(client, addr, username, password):
 
 # provition ssh-based honeypot
 
-def honeypot(address, port, username, password, tarpit=False):
+def honeypot(address, port, username, password):
     
     # Open a new socket using TCP, bind to port.
     socks = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
@@ -173,9 +173,8 @@ def honeypot(address, port, username, password, tarpit=False):
             print("!!! Exception - Could not open new client connection !!!")
             print(error)
 
-honeypot("127.0.0.1", 2224, username=None , password=None)
-
-
+if __name__ == "__main__":
+    honeypot("127.0.0.1", 2224, username=None , password=None)
 
 
 
